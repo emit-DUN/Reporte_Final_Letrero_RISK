@@ -21,4 +21,4 @@ Diseño y construcción de un letrero luminoso funcional con la leyenda **"RISK"
 
 ## Entregables y Evidencias
 * **Documentación Técnica Completa (PDF):** [`Reporte_Final_Letrero_RISK.pdf`](./Reporte_Final_Letrero_RISK.pdf)
-* **Video Demostrativo (60–90 s sin cortes):** *[Pegar aquí el enlace de Drive/YouTube en cuanto te lo pasen]*
+* **Video Demostrativo :
